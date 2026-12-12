@@ -1,0 +1,6 @@
+# Jangan pernah commit token, session, dan log ke GitHub.
+.env
+session_*.json
+bot.log
+__pycache__/
+*.pyc
